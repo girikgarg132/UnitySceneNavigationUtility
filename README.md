@@ -155,6 +155,10 @@ For pull requests:
 - Add or update tests where possible.
 - Isolate any internal Unity API usage the way `NavigationFileMenu.cs` does, with a graceful fallback.
 
+## AI assistance
+
+This tool was designed and built by Girik Garg. An AI coding assistant (Claude, by Anthropic) was used to assist during development, for example with drafting code, tests, and documentation. Every design decision and change was directed, reviewed, and tested by the author, who maintains the package and is responsible for it.
+
 ## License
 
 MIT © Girik Garg. See [LICENSE](LICENSE).
